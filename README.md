@@ -14,7 +14,7 @@ Set your address in `.env.production` before building. Upload `dist/` to any sta
 ## Deploy on Coolify
 
 1. New resource, from a Git repository, build pack **Dockerfile**, port **80**.
-2. Set the domain, and add the same address as the build variable `VITE_SITE_URL`.
+2. Set the domain, and put the same address in `.env.production`.
 3. Deploy. After that, every push to the repository can deploy itself.
 
 ## Change the business details

@@ -4,9 +4,8 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
-# Set VITE_SITE_URL in Coolify as a build variable, e.g. https://homes.example.com
-ARG VITE_SITE_URL=https://example.com
-ENV VITE_SITE_URL=$VITE_SITE_URL
+# Optional: overrides the address in .env.production when set as a build variable in Coolify
+ARG VITE_SITE_URL
 RUN npm run build
 
 FROM nginx:stable-alpine
