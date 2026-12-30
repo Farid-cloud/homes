@@ -1,0 +1,31 @@
+{
+  "name": "eyvan-rentals",
+  "version": "1.0.0",
+  "description": "Rental catalog for houses and apartments with WhatsApp enquiries",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "build:preview": "tsc --noEmit && vite build --mode preview",
+    "preview": "vite preview",
+    "map": "node scripts/build-map.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.2",
+    "@fontsource-variable/ysabeau": "^6.0.2",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "simple-icons": "^16.42.0",
+    "topojson-client": "^3.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "world-atlas": "^2.0.2"
+  },
+  "private": true,
+  "type": "module"
+}

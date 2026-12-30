@@ -1,0 +1,678 @@
+[
+  {
+    "id": "p-01",
+    "slug": "arches-house-mardakan",
+    "title": "Arches House",
+    "type": "villa",
+    "stays": [
+      "daily",
+      "monthly"
+    ],
+    "area": "Mardakan",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.4925,
+      "lng": 50.139
+    },
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "sizeM2": 320,
+    "maxGuests": 9,
+    "parking": "3 cars, gated",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "3 nights",
+      "monthly": "1 month"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": true,
+    "summary": "A stone villa with arched windows facing the Caspian and a pool below the loggia.",
+    "description": [
+      "The living room runs the full depth of the ground floor, with three arched windows open to the terrace and the sea behind it. Mornings are bright, evenings are gold.",
+      "Downstairs there is a kitchen with a long marble island and a shaded loggia by the pool. The four bedrooms are upstairs, two of them with doors to the roof terrace."
+    ],
+    "areaNote": "A quiet residential street in Mardakan, a short walk from the arboretum and about 35 minutes by car from the centre of Baku.",
+    "amenities": [
+      "Sea view",
+      "Private pool",
+      "Terrace",
+      "Garden",
+      "Air conditioning",
+      "Underfloor heating",
+      "Wi-Fi",
+      "Dishwasher",
+      "Washing machine",
+      "Barbecue area",
+      "Gated parking",
+      "Pets on request"
+    ],
+    "photos": [
+      {
+        "id": "arches-living",
+        "alt": "Living room with three arched windows facing the sea"
+      },
+      {
+        "id": "arches-ext",
+        "alt": "Stone loggia and pool at the front of the villa"
+      },
+      {
+        "id": "arches-bedroom",
+        "alt": "Main bedroom with an arched window and garnet throw"
+      },
+      {
+        "id": "arches-kit",
+        "alt": "Oak kitchen with a marble island"
+      }
+    ],
+    "listedOn": "2026-12-18"
+  },
+  {
+    "id": "p-02",
+    "slug": "boulevard-loft-sahil",
+    "title": "Boulevard Loft",
+    "type": "apartment",
+    "stays": [
+      "daily",
+      "monthly"
+    ],
+    "area": "Sahil",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.3725,
+      "lng": 49.8475
+    },
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "sizeM2": 96,
+    "maxGuests": 4,
+    "floor": "9th of 14",
+    "parking": "Paid parking nearby",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "2 nights",
+      "monthly": "3 months"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": true,
+    "summary": "Dark oak, walnut slats and tall windows, five minutes on foot from the seaside boulevard.",
+    "description": [
+      "A corner apartment with a long sofa made for film nights and a black kitchen made for cooking in. The windows look over the rooftops to the bay.",
+      "The main bedroom takes a king-size bed and the second works as a guest room or a study."
+    ],
+    "areaNote": "In the centre of the city. Sahil metro, the boulevard and the shops on Nizami Street are all within a ten-minute walk.",
+    "amenities": [
+      "City view",
+      "Air conditioning",
+      "Central heating",
+      "Wi-Fi",
+      "Smart TV",
+      "Dishwasher",
+      "Washing machine",
+      "Desk",
+      "Lift",
+      "Building security"
+    ],
+    "photos": [
+      {
+        "id": "boulevard-living",
+        "alt": "Living room with walnut slat wall and dark sofa"
+      },
+      {
+        "id": "boulevard-bedroom",
+        "alt": "Bedroom with a walnut slat wall"
+      },
+      {
+        "id": "boulevard-kit",
+        "alt": "Black kitchen with marble island and leather stools"
+      },
+      {
+        "id": "boulevard-bath",
+        "alt": "Bathroom with a round mirror and freestanding bath"
+      }
+    ],
+    "listedOn": "2026-12-10"
+  },
+  {
+    "id": "p-03",
+    "slug": "courtyard-house-old-city",
+    "title": "Old City Courtyard",
+    "type": "house",
+    "stays": [
+      "daily"
+    ],
+    "area": "Old City",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.3664,
+      "lng": 49.8352
+    },
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "sizeM2": 78,
+    "maxGuests": 3,
+    "parking": "No car access, parking at the gate",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "2 nights"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": true,
+    "summary": "A small limestone house around its own courtyard, with a timber balcony overhead.",
+    "description": [
+      "Behind a plain door in the lanes of Icherisheher is a private courtyard with olive trees and a table for breakfast. The house keeps its limestone walls, and they stay cool in July.",
+      "One bedroom, a sitting room with arched windows and a compact kitchen. The sofa converts for a third guest."
+    ],
+    "areaNote": "Inside the walls of the Old City. The Maiden Tower and Icherisheher metro are both a few minutes on foot.",
+    "amenities": [
+      "Private courtyard",
+      "Balcony",
+      "Air conditioning",
+      "Underfloor heating",
+      "Wi-Fi",
+      "Smart TV",
+      "Washing machine",
+      "Coffee machine",
+      "Self check-in"
+    ],
+    "photos": [
+      {
+        "id": "courtyard-ext",
+        "alt": "Limestone courtyard with a timber balcony and breakfast table"
+      },
+      {
+        "id": "courtyard-living",
+        "alt": "Sitting room with arched windows and a stone wall"
+      },
+      {
+        "id": "courtyard-bedroom",
+        "alt": "Bedroom with a limestone wall"
+      },
+      {
+        "id": "courtyard-kit",
+        "alt": "Oak kitchen with a round marble table"
+      }
+    ],
+    "listedOn": "2026-12-22"
+  },
+  {
+    "id": "p-04",
+    "slug": "white-city-18",
+    "title": "White City 18",
+    "type": "apartment",
+    "stays": [
+      "monthly"
+    ],
+    "area": "White City",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.383,
+      "lng": 49.889
+    },
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "sizeM2": 142,
+    "maxGuests": 6,
+    "floor": "18th of 24",
+    "parking": "1 space, underground",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "monthly": "6 months"
+    },
+    "availability": {
+      "status": "reserved",
+      "from": "2027-02-01"
+    },
+    "featured": false,
+    "summary": "Three pale, quiet bedrooms on the 18th floor, with a wall of glass over the city.",
+    "description": [
+      "Everything here is kept light: pale oak, off-white cabinets, veined marble. The living room window is almost the full width of the room.",
+      "The main bedroom has its own bathroom. The other two share a second one, and there is a utility room for laundry and suitcases."
+    ],
+    "areaNote": "A new district east of the centre with a park, schools and a seafront path. The centre is about ten minutes by car.",
+    "amenities": [
+      "City view",
+      "Air conditioning",
+      "Underfloor heating",
+      "Wi-Fi",
+      "Dishwasher",
+      "Washing machine",
+      "Tumble dryer",
+      "Gym in building",
+      "Lift",
+      "Building security",
+      "Underground parking",
+      "Children's playground"
+    ],
+    "photos": [
+      {
+        "id": "whitecity-living",
+        "alt": "Living room with a full-width window over the city"
+      },
+      {
+        "id": "whitecity-kit",
+        "alt": "Off-white kitchen with a marble island"
+      },
+      {
+        "id": "whitecity-bedroom",
+        "alt": "Bedroom with a pale blue throw"
+      },
+      {
+        "id": "whitecity-bath",
+        "alt": "Marble bathroom with a freestanding bath"
+      }
+    ],
+    "listedOn": "2026-11-28"
+  },
+  {
+    "id": "p-05",
+    "slug": "pine-garden-house-novkhani",
+    "title": "Pine Garden House",
+    "type": "house",
+    "stays": [
+      "daily",
+      "monthly"
+    ],
+    "area": "Novkhani",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.533,
+      "lng": 49.785
+    },
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "sizeM2": 260,
+    "maxGuests": 8,
+    "parking": "2 cars, carport",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "3 nights",
+      "monthly": "1 month"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": true,
+    "summary": "A timber and white-plaster family house with a lawn, tall trees and a table outside.",
+    "description": [
+      "The ground floor opens to the garden on two sides, so children can run in and out while dinner is cooking. There is a wall of books and a sofa long enough for everyone.",
+      "Four bedrooms, three bathrooms and a sage-green kitchen. The outdoor table seats six."
+    ],
+    "areaNote": "Set back from the coast road in Novkhani, about ten minutes by car from the beach and 30 minutes from the city.",
+    "amenities": [
+      "Garden",
+      "Terrace",
+      "Air conditioning",
+      "Central heating",
+      "Fireplace",
+      "Wi-Fi",
+      "Dishwasher",
+      "Washing machine",
+      "Barbecue area",
+      "Gated parking",
+      "Children's playground",
+      "Pets on request"
+    ],
+    "photos": [
+      {
+        "id": "pinegarden-ext",
+        "alt": "Two-storey timber and white house with a lawn"
+      },
+      {
+        "id": "pinegarden-living",
+        "alt": "Living room with a bookshelf and green sofa"
+      },
+      {
+        "id": "pinegarden-kit",
+        "alt": "Sage green kitchen with an island"
+      },
+      {
+        "id": "pinegarden-bedroom",
+        "alt": "Bedroom looking out to the garden"
+      }
+    ],
+    "listedOn": "2026-12-05"
+  },
+  {
+    "id": "p-06",
+    "slug": "narimanov-family-apartment",
+    "title": "Narimanov Family Apartment",
+    "type": "apartment",
+    "stays": [
+      "monthly"
+    ],
+    "area": "Narimanov",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.405,
+      "lng": 49.869
+    },
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "sizeM2": 128,
+    "maxGuests": 6,
+    "floor": "7th of 16",
+    "parking": "1 space, courtyard",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "monthly": "3 months"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": false,
+    "summary": "A warm three-bedroom home near schools, parks and the metro.",
+    "description": [
+      "A living room with space for two armchairs, a full bookshelf and a rug to play on. The deep blue kitchen has a counter that seats three at breakfast.",
+      "Bedrooms are on the quiet courtyard side of the building."
+    ],
+    "areaNote": "Narimanov metro is seven minutes on foot, with supermarkets, two schools and a park in the same few streets.",
+    "amenities": [
+      "City view",
+      "Air conditioning",
+      "Central heating",
+      "Wi-Fi",
+      "Smart TV",
+      "Dishwasher",
+      "Washing machine",
+      "Desk",
+      "Lift",
+      "Children's playground",
+      "Pets on request"
+    ],
+    "photos": [
+      {
+        "id": "narimanov-living",
+        "alt": "Living room with a wide window and bookshelf"
+      },
+      {
+        "id": "narimanov-kit",
+        "alt": "Deep blue kitchen with an island"
+      },
+      {
+        "id": "narimanov-bedroom",
+        "alt": "Bedroom with an oak bed and olive tree"
+      },
+      {
+        "id": "narimanov-bath",
+        "alt": "Bathroom with cream tiles and a blue vanity"
+      }
+    ],
+    "listedOn": "2026-12-14"
+  },
+  {
+    "id": "p-07",
+    "slug": "nizami-studio",
+    "title": "Nizami Studio",
+    "type": "studio",
+    "stays": [
+      "daily",
+      "monthly"
+    ],
+    "area": "Nizami Street",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.377,
+      "lng": 49.8425
+    },
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "sizeM2": 44,
+    "maxGuests": 2,
+    "floor": "5th of 9",
+    "parking": "Paid parking nearby",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "1 night",
+      "monthly": "1 month"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": false,
+    "summary": "A compact studio with a garnet sofa, right above the city's main walking street.",
+    "description": [
+      "Everything is within reach: a proper double bed, a small kitchen with a table for four, and a sitting area with morning sun.",
+      "It suits a couple on a city break or one person on a work assignment."
+    ],
+    "areaNote": "On Nizami Street itself, with cafes, theatres and 28 May metro nearby.",
+    "amenities": [
+      "City view",
+      "Air conditioning",
+      "Central heating",
+      "Wi-Fi",
+      "Smart TV",
+      "Washing machine",
+      "Desk",
+      "Coffee machine",
+      "Lift",
+      "Self check-in"
+    ],
+    "photos": [
+      {
+        "id": "nizami-living",
+        "alt": "Sitting area with a garnet sofa and patterned rug"
+      },
+      {
+        "id": "nizami-bedroom",
+        "alt": "Sleeping area with a double bed"
+      },
+      {
+        "id": "nizami-kit",
+        "alt": "Compact kitchen with a round marble table"
+      },
+      {
+        "id": "nizami-bath",
+        "alt": "Bathroom with cream tiles and an oak vanity"
+      }
+    ],
+    "listedOn": "2026-12-20"
+  },
+  {
+    "id": "p-08",
+    "slug": "bilgah-shore-villa",
+    "title": "Bilgah Shore Villa",
+    "type": "villa",
+    "stays": [
+      "daily"
+    ],
+    "area": "Bilgah",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.576,
+      "lng": 50.04
+    },
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "sizeM2": 410,
+    "maxGuests": 12,
+    "parking": "4 cars, gated",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "3 nights"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": true,
+    "summary": "Five bedrooms, a long pool and the northern shore on the horizon.",
+    "description": [
+      "Built for a full house. Two facing sofas look past the pool to the sea, and the glass doors slide away in warm weather.",
+      "There are five bedrooms, each with its own bathroom or one shared between two, and a kitchen that can handle a crowd."
+    ],
+    "areaNote": "On the northern shore of the peninsula, a few minutes from Bilgah beach and about 40 minutes from the city centre.",
+    "amenities": [
+      "Sea view",
+      "Private pool",
+      "Terrace",
+      "Garden",
+      "Air conditioning",
+      "Underfloor heating",
+      "Wi-Fi",
+      "Dishwasher",
+      "Washing machine",
+      "Barbecue area",
+      "Gated parking"
+    ],
+    "photos": [
+      {
+        "id": "bilgah-ext",
+        "alt": "White villa with a long pool, loungers and parasols"
+      },
+      {
+        "id": "bilgah-living",
+        "alt": "Living room with two sofas facing the pool and sea"
+      },
+      {
+        "id": "bilgah-bedroom",
+        "alt": "Bedroom with a timber slat wall"
+      },
+      {
+        "id": "bilgah-kit",
+        "alt": "Kitchen with a marble island and blue stools"
+      }
+    ],
+    "listedOn": "2026-12-26"
+  },
+  {
+    "id": "p-09",
+    "slug": "badamdar-townhouse",
+    "title": "Badamdar Townhouse",
+    "type": "townhouse",
+    "stays": [
+      "monthly"
+    ],
+    "area": "Badamdar",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.342,
+      "lng": 49.803
+    },
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "sizeM2": 175,
+    "maxGuests": 6,
+    "parking": "1 car, at the door",
+    "furnishing": "Part furnished",
+    "minStay": {
+      "monthly": "6 months"
+    },
+    "availability": {
+      "status": "rented",
+      "from": "2027-04-15"
+    },
+    "featured": false,
+    "summary": "A brick townhouse on a calm terrace, with olive trees by the door.",
+    "description": [
+      "Two storeys with the living room and kitchen below and three bedrooms above. The first-floor balcony catches the late sun.",
+      "It comes part furnished, so there is room for your own things."
+    ],
+    "areaNote": "In the hills above the bay, with local shops on the main road and the centre about 15 minutes by car.",
+    "amenities": [
+      "Balcony",
+      "Garden",
+      "Air conditioning",
+      "Central heating",
+      "Wi-Fi",
+      "Dishwasher",
+      "Washing machine",
+      "Storage room",
+      "Pets on request"
+    ],
+    "photos": [
+      {
+        "id": "badamdar-ext",
+        "alt": "Row of brick and white townhouses with balconies"
+      },
+      {
+        "id": "badamdar-living",
+        "alt": "Living room with a stone table and leather armchair"
+      },
+      {
+        "id": "badamdar-kit",
+        "alt": "Sage kitchen with an island"
+      },
+      {
+        "id": "badamdar-bedroom",
+        "alt": "Bedroom looking over the garden"
+      }
+    ],
+    "listedOn": "2026-10-30"
+  },
+  {
+    "id": "p-10",
+    "slug": "hilltop-penthouse-yasamal",
+    "title": "Hilltop Penthouse",
+    "type": "penthouse",
+    "stays": [
+      "daily",
+      "monthly"
+    ],
+    "area": "Yasamal",
+    "city": "Baku",
+    "coordinates": {
+      "lat": 40.383,
+      "lng": 49.814
+    },
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "sizeM2": 210,
+    "maxGuests": 6,
+    "floor": "21st, top floor",
+    "parking": "2 spaces, underground",
+    "furnishing": "Fully furnished",
+    "minStay": {
+      "daily": "2 nights",
+      "monthly": "3 months"
+    },
+    "availability": {
+      "status": "available"
+    },
+    "featured": true,
+    "summary": "Marble floors, glass on two sides and a roof terrace for the evenings.",
+    "description": [
+      "The living room sits in the corner of the building, so the city turns from day to night on both sides of you. Outside, the terrace has a covered lounge and a fire bowl.",
+      "Three bedrooms, each with its own bathroom. The lift opens on a private landing."
+    ],
+    "areaNote": "High on the Yasamal side of the city, about ten minutes by car from the boulevard.",
+    "amenities": [
+      "City view",
+      "Sea view",
+      "Roof terrace",
+      "Air conditioning",
+      "Underfloor heating",
+      "Wi-Fi",
+      "Smart TV",
+      "Dishwasher",
+      "Washing machine",
+      "Tumble dryer",
+      "Lift",
+      "Building security",
+      "Underground parking"
+    ],
+    "photos": [
+      {
+        "id": "hilltop-living",
+        "alt": "Corner living room with city views at dusk"
+      },
+      {
+        "id": "hilltop-ext",
+        "alt": "Roof terrace with sofas and a fire bowl at dusk"
+      },
+      {
+        "id": "hilltop-bedroom",
+        "alt": "Bedroom with a garnet throw"
+      },
+      {
+        "id": "hilltop-bath",
+        "alt": "Marble bathroom with a dark oak vanity"
+      }
+    ],
+    "listedOn": "2026-12-28"
+  }
+]
