@@ -1,10 +1,10 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type AnchorHTMLAttributes, type ReactNode } from "react";
 
 export type Route =
-  | { page: "home" | "properties" | "daily-rentals" | "monthly-rentals" | "about" | "contact" | "not-found" }
+  | { page: "home" | "properties" | "daily-rentals" | "monthly-rentals" | "about" | "contact" | "admin" | "not-found" }
   | { page: "property"; slug: string };
 
-const PAGES = ["home", "properties", "daily-rentals", "monthly-rentals", "about", "contact"] as const;
+const PAGES = ["home", "properties", "daily-rentals", "monthly-rentals", "about", "contact", "admin"] as const;
 /** "path" gives real addresses for search engines; "hash" runs from any folder without a server. */
 export const usesPaths = import.meta.env.VITE_ROUTER !== "hash";
 
@@ -20,7 +20,7 @@ export function hrefFor(route: Route): string {
 function currentRoute(): Route {
   if (!usesPaths) {
     const hash = window.location.hash.slice(1);
-    if (!hash) return { page: "home" };
+    if (!hash) return { page: import.meta.env.MODE === "preview" ? "admin" : "home" };
     if (hash.startsWith("home-")) return { page: "property", slug: hash.slice(5) };
     const page = PAGES.find((p) => p === hash);
     return { page: page ?? "not-found" };

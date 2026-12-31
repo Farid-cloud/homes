@@ -4,6 +4,13 @@ export type PropertyType = (typeof PROPERTY_TYPES)[number];
 export type Stay = "daily" | "monthly";
 export type AvailabilityStatus = "available" | "reserved" | "rented";
 
+export const AMENITIES = [
+  "Sea view", "City view", "Private pool", "Terrace", "Roof terrace", "Balcony", "Garden", "Private courtyard", "Barbecue area",
+  "Air conditioning", "Central heating", "Underfloor heating", "Fireplace", "Wi-Fi", "Smart TV", "Desk", "Coffee machine",
+  "Dishwasher", "Washing machine", "Tumble dryer", "Storage room", "Lift", "Building security", "Gym in building",
+  "Gated parking", "Underground parking", "Children's playground", "Pets on request", "Self check-in",
+] as const;
+
 export interface Photo {
   /** File name without size or extension, e.g. "arches-living" */
   id: string;
@@ -37,6 +44,21 @@ export interface Property {
   photos: Photo[];
   /** ISO date the listing was added, used for "Newest" */
   listedOn: string;
+}
+
+/** What the admin panel works with: a listing plus whether visitors can see it */
+export interface AdminProperty extends Property {
+  published: boolean;
+}
+
+export interface Settings {
+  whatsapp: string;
+  phoneDisplay: string;
+  email: string;
+  address: string;
+  hours: string;
+  instagram: { handle: string; url: string };
+  tiktok: { handle: string; url: string };
 }
 
 export const TYPE_LABEL: Record<PropertyType, { one: string; many: string }> = {

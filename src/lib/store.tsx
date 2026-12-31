@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { propertyRepository } from "../data/propertyRepository";
 import type { Property } from "../types/property";
 import { filtersFromQuery, type Filters } from "./filters";
@@ -8,6 +8,7 @@ interface CatalogValue {
   status: "loading" | "ready" | "error";
   filters: Filters;
   setFilters: (next: Filters) => void;
+  reload: () => void;
 }
 const CatalogContext = createContext<CatalogValue | null>(null);
 
@@ -16,6 +17,9 @@ export function CatalogProvider({ children }: { children: ReactNode }) {
   const [status, setStatus] = useState<CatalogValue["status"]>("loading");
   const [filters, setFilters] = useState<Filters>(() => filtersFromQuery(window.location.search));
 
+  const [round, setRound] = useState(0);
+  const reload = useCallback(() => setRound((n) => n + 1), []);
+
   useEffect(() => {
     let live = true;
     propertyRepository.list().then(
@@ -23,9 +27,9 @@ export function CatalogProvider({ children }: { children: ReactNode }) {
       () => { if (live) setStatus("error"); },
     );
     return () => { live = false; };
-  }, []);
+  }, [round]);
 
-  const value = useMemo(() => ({ properties, status, filters, setFilters }), [properties, status, filters]);
+  const value = useMemo(() => ({ properties, status, filters, setFilters, reload }), [properties, status, filters, reload]);
   return <CatalogContext value={value}>{children}</CatalogContext>;
 }
 

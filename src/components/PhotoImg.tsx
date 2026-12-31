@@ -7,7 +7,7 @@ export function PhotoImg({ photo, sizes, eager }: Props) {
   return (
     <img
       src={photoUrl(photo.id, 1080)}
-      srcSet={PHOTO_WIDTHS.map((w) => `${photoUrl(photo.id, w)} ${w}w`).join(", ")}
+      srcSet={photo.id.startsWith("data:") ? undefined : PHOTO_WIDTHS.map((w) => `${photoUrl(photo.id, w)} ${w}w`).join(", ")}
       sizes={sizes}
       width={1080}
       height={720}

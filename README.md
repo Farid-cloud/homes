@@ -5,45 +5,39 @@ A catalog site for rental homes with WhatsApp enquiries. React, TypeScript and V
 ## Run it
 
     npm install
-    npm run dev            # local development
-    npm run build          # live site in dist/, one HTML file per page, sitemap.xml
-    npm run build:preview  # copy that runs from any folder, in dist-preview/
-
-Set your address in `.env.production` before building. Upload `dist/` to any static host.
+    npm run dev            # the public site with sample listings
+    npm run build && npm run start:local   # everything, at http://localhost:3000
+    npm test               # sign-in, permissions, uploads (build first)
+    npm run build:preview  # demo copy that runs from any folder, in dist-preview/
 
 ## Deploy on Coolify
 
-1. New resource, from a Git repository, build pack **Dockerfile**, port **80**.
-2. Set the domain, and put the same address in `.env.production`.
-3. Deploy. After that, every push to the repository can deploy itself.
+1. Git repository, build pack **Dockerfile**, port **80**.
+2. **Persistent Storage: add a volume mounted at `/data`.** Without it every deploy erases listings, photos and the admin account.
+3. Environment variable `SITE_URL`, for example `https://homes.example.com`.
+4. Deploy, open the app's **Logs** and copy `ADMIN SETUP CODE`.
+5. Open `/admin`, enter the code, choose an email and password, and scan the QR code with an authenticator app.
 
-## Change the business details
+Lost the phone or password: run `node server/reset-admin.ts` in Coolify's Terminal, then restart. Listings stay.
 
-`src/config/site.ts` holds the name, WhatsApp number, phone, email, hours, Instagram and TikTok.
-The brand name also appears in `index.html` and `scripts/prerender.mjs`. Colours, type and spacing are in `src/styles/tokens.css`.
+## Data
 
-## Add, edit or remove a home
+Listings, contact details and the admin account are in `/data/homes.db` (SQLite), photos in `/data/photos`.
+A database copy is written to `/data/backups` every night at 03:00 Baku time and kept for two weeks. It is on the same disk, so also copy `/data` somewhere else regularly.
+`src/data/properties.json` only fills an empty database on the first start.
 
-1. Prepare photos: `python scripts/photos.py originals/*.jpg`
-2. Edit `src/data/properties.json`. Copy an existing entry and give it a new `id` and `slug`. The fields are described in `src/types/property.ts`.
-3. Build again. Filters, categories, the map, similar homes and the sitemap update themselves.
+## Security
 
-- Availability: `"availability": { "status": "available" | "reserved" | "rented", "from": "2027-02-01" }`
-- Featured on the home page: `"featured": true` (the first six are shown)
-
-## Connect a backend and an admin panel later
-
-Pages never read the JSON file directly. They use `PropertyRepository` in `src/data/propertyRepository.ts`.
-
-1. Write an API client that implements `list()` and export it there in place of `jsonRepository`.
-2. Build the admin panel against `AdminPropertyRepository`, which already names what it needs: `save`, `remove`, `setAvailability`, `setFeatured`. Put it behind a sign-in, and check permissions on the server.
-3. Point `src/lib/images.ts` at your image storage.
-4. Make `scripts/prerender.mjs` read from the API, or move to a server-rendered framework if listings change many times a day.
+scrypt password hash, required one-time code, sessions stored hashed, HttpOnly/Secure/SameSite=Strict cookie, origin check on every change,
+lockout after 10 failures in 15 minutes, uploads re-encoded (camera location removed), strict Content-Security-Policy. One admin account.
 
 ## Structure
 
     src/config      business details
-    src/data        listings, repository, coastline
+    server          pages, admin API, sign-in, database
+    src/admin       the admin panel
+    src/shared      checks used by both the panel and the server
+    src/data        sample listings, repository, coastline
     src/types       the property model
     src/lib         routing, filters, WhatsApp messages, SEO
     src/components  cards, gallery, filters, enquiry panel, map

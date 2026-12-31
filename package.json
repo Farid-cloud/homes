@@ -4,22 +4,30 @@
   "description": "Rental catalog for houses and apartments with WhatsApp enquiries",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/prerender.mjs",
+    "build": "tsc --noEmit && vite build",
     "build:preview": "tsc --noEmit && vite build --mode preview",
     "preview": "vite preview",
-    "map": "node scripts/build-map.mjs"
+    "map": "node scripts/build-map.mjs",
+    "start": "node server/index.ts",
+    "test": "node --test server/*.test.ts",
+    "start:local": "LOCAL=1 PORT=3000 SITE_URL=http://localhost:3000 node server/index.ts"
   },
   "dependencies": {
-    "@fontsource-variable/hanken-grotesk": "^6.0.2",
-    "@fontsource-variable/ysabeau": "^6.0.2",
-    "lucide-react": "^1.97.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "@hono/node-server": "^2.2.0",
+    "hono": "^5.0.7",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.2",
+    "@fontsource-variable/ysabeau": "^6.0.2",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
+    "lucide-react": "^1.97.0",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "simple-icons": "^16.42.0",
     "topojson-client": "^3.1.0",
     "typescript": "^7.1.2",
@@ -27,5 +35,8 @@
     "world-atlas": "^2.0.2"
   },
   "private": true,
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  }
 }

@@ -1,7 +1,9 @@
-/** Everything about the business lives here. Change it once and the whole site follows. */
+import type { Settings } from "../types/property";
+
+/** Business details. The contact fields are starting values: the admin panel's settings replace them. */
 export const site = {
   name: "Eyvan",
-  url: (import.meta.env.VITE_SITE_URL as string | undefined) ?? "",
+  url: typeof location === "undefined" ? "" : location.origin,
   tagline: "Houses and apartments for rent in Baku and along the Absheron coast",
   /** International format, digits only. Sample number: replace before launch. */
   whatsapp: "994500000000",
@@ -11,4 +13,8 @@ export const site = {
   hours: "Every day, 09:00 to 21:00",
   instagram: { handle: "@yourbrand", url: "https://www.instagram.com/" },
   tiktok: { handle: "@yourbrand", url: "https://www.tiktok.com/" },
-} as const;
+};
+
+export function applySettings(settings: Settings) {
+  Object.assign(site, settings);
+}

@@ -1,27 +1,21 @@
-import type { Property } from "../types/property";
+import type { Property, Settings } from "../types/property";
 
 /** What the public site needs. The UI only ever talks to this interface. */
 export interface PropertyRepository {
   list(): Promise<Property[]>;
 }
 
-/**
- * What an admin panel will need. Implement it against your backend; the public pages
- * do not change, because they only read through PropertyRepository.
- */
-export interface AdminPropertyRepository extends PropertyRepository {
-  save(property: Property): Promise<Property>;
-  remove(id: string): Promise<void>;
-  setAvailability(id: string, availability: Property["availability"]): Promise<void>;
-  setFeatured(id: string, featured: boolean): Promise<void>;
-}
+export const isDemo = import.meta.env.MODE === "preview";
 
-/** Today's source: a JSON file. Swap this one export for an API client later. */
-const jsonRepository: PropertyRepository = {
+/** The server puts the listings and contact details inside every page it sends. */
+const boot: { properties: Property[]; settings: Settings } | null = JSON.parse(document.getElementById("boot")?.textContent ?? "null");
+export const bootSettings = boot?.settings;
+
+export const propertyRepository: PropertyRepository = {
   async list() {
-    const { default: data } = await import("./properties.json");
-    return data as Property[];
+    if (boot) return boot.properties;
+    if (isDemo) return (await (await import("../admin/demoApi")).demoHomes()).filter((p) => p.published);
+    const { default: sample } = await import("./properties.json"); // `npm run dev` without the server
+    return sample as Property[];
   },
 };
-
-export const propertyRepository: PropertyRepository = jsonRepository;
